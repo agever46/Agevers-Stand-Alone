@@ -12,6 +12,10 @@ Allow: /
 User-agent: facebookexternalhit
 Allow: /
 
+# Aggressive third-party crawler: caused ~390k requests in one hour on 2026-11-29
+User-agent: ShapBot
+Disallow: /
+
 # AI / LLM crawlers — explicitly allowed for GEO discoverability
 User-agent: GPTBot
 Allow: /
